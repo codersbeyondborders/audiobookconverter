@@ -1,0 +1,68 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Kiro
+.kiro/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Firebase
+.firebase/
+firebase-debug.log
+firebase-credentials.json
+**/firebase-credentials.json
+*-credentials.json
+**/*-credentials.json
+
+# Secrets & Credentials
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+**/secrets/
+**/credentials/
+*.secret
+*.credentials
+service-account*.json
+**/service-account*.json
+
+# Temporary files
+tmp/
+temp/
+*.tmp

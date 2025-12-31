@@ -1,0 +1,30 @@
+{
+  "name": "pdf-audiobook-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-Agentic PDF to Audiobook Platform",
+  "workspaces": [
+    "frontend",
+    "shared"
+  ],
+  "scripts": {
+    "frontend:dev": "npm run dev --workspace=frontend",
+    "frontend:build": "npm run build --workspace=frontend",
+    "frontend:test": "npm run test --workspace=frontend",
+    "shared:build": "npm run build --workspace=shared",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "pdf",
+    "audiobook",
+    "tts",
+    "ai",
+    "elevenlabs",
+    "google-adk"
+  ],
+  "license": "MIT"
+}
